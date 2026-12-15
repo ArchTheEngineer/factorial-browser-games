@@ -1,0 +1,36 @@
+# Rust
+**/target/
+**/*.rs.bk
+
+# Node.js
+**/node_modules/
+**/dist/
+**/.vite/
+
+# WebAssembly generated files
+**/pkg/
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDEs and editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
